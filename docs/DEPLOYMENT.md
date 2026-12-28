@@ -4,7 +4,7 @@ Use [the hybrid deployment instructions](HYBRID_SEARCH.md) and
 `deploy/install-release.sh` for new releases. The dated instructions below
 document the original TF-IDF deployment and its rollback history.
 
-# Deploy to svp.walterslabs.dev
+# Deploy to svp.jacksonwalters.com
 
 The inspected VPS is Ubuntu 24.04 with Python 3.12, Nginx and Certbot, about
 1 GiB RAM and 16 GiB free disk. Docker is not installed. Use the native service
@@ -73,17 +73,17 @@ other services before exposing the site. Do not raise worker count by default.
 
 ## DNS and HTTPS activation
 
-Create an A record for `svp.walterslabs.dev` pointing to the VPS IPv4 address.
+Create an A record for `svp.jacksonwalters.com` pointing to the VPS IPv4 address.
 Add AAAA only if IPv6 is configured and reachable. After DNS resolves correctly:
 
 ```sh
-sudo cp /opt/scvpublic/current/deploy/svp.walterslabs.dev.conf /etc/nginx/sites-available/svp.walterslabs.dev
-sudo ln -s /etc/nginx/sites-available/svp.walterslabs.dev /etc/nginx/sites-enabled/svp.walterslabs.dev
+sudo cp /opt/scvpublic/current/deploy/svp.jacksonwalters.com.conf /etc/nginx/sites-available/svp.jacksonwalters.com
+sudo ln -s /etc/nginx/sites-available/svp.jacksonwalters.com /etc/nginx/sites-enabled/svp.jacksonwalters.com
 sudo nginx -t
 sudo systemctl reload nginx
-sudo certbot --nginx -d svp.walterslabs.dev --redirect
-curl --fail https://svp.walterslabs.dev/healthz
-curl --fail 'https://svp.walterslabs.dev/?q1=gay+marriage' -o /dev/null
+sudo certbot --nginx -d svp.jacksonwalters.com --redirect
+curl --fail https://svp.jacksonwalters.com/healthz
+curl --fail 'https://svp.jacksonwalters.com/?q1=gay+marriage' -o /dev/null
 sudo certbot renew --dry-run
 ```
 

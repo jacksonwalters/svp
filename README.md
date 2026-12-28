@@ -1,7 +1,7 @@
 # SCOTUS v. Public Opinion
 
 A rebuilt 2018 Data Incubator capstone comparing descriptive Supreme Court and
-public-opinion trends. The live app is <https://svp.walterslabs.dev>.
+public-opinion trends. The live app is <https://svp.jacksonwalters.com>.
 
 Court and survey search combine TF-IDF with precomputed embeddings. Sources
 include SCOTUS/SCDB, ANES, GSS, CES, Pew Wave 25, and WVS. Flask serves local

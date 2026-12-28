@@ -99,7 +99,7 @@ sudo bash /home/jackson/scvpublic/releases/20261023-hybrid/deploy/install-releas
 ```
 
 After activation, verify `/healthz` reports `search_mode: hybrid` and rerun the
-HTTP acceptance check against `https://svp.walterslabs.dev`.
+HTTP acceptance check against `https://svp.jacksonwalters.com`.
 
 ## Source-quality repair candidate
 

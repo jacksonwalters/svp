@@ -33,7 +33,7 @@ def main():
               for p in Path(folder).rglob('*') if p.is_file()]
     paths += [Path('deploy')/name for name in
               ('install-release.sh', 'scvpublic.service', 'activate-public.sh',
-               'svp.walterslabs.dev.conf', 'prune-releases.sh')]
+               'svp.jacksonwalters.com.conf', 'prune-releases.sh')]
     paths += [Path('scripts/check_serving.py')]
     extra = []
     if args.hybrid:
